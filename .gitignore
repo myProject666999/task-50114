@@ -1,6 +1,5 @@
-.env
-.env.*
-*.pem
-*.key
-secrets/
-*.token
+build/
+*.o
+*.a
+*.so
+gmon.out
